@@ -1,0 +1,517 @@
+{
+  "test_summary": {
+    "total_tests": 6,
+    "correct_classifications": 5,
+    "classification_accuracy": 0.8333333333333334,
+    "validation_accuracy": 0.0,
+    "confidence_distribution": {
+      "high": 6,
+      "medium": 0,
+      "low": 0
+    },
+    "type_distribution": {
+      "Electricity Bill": 1,
+      "Water Bill": 1,
+      "Phone/Mobile Bill": 1,
+      "Internet Bill": 1,
+      "Credit Card Bill": 1,
+      "Gas Bill": 1
+    }
+  },
+  "classifier_report": {
+    "total_classifications": 6,
+    "average_confidence": 1.0,
+    "type_distribution": {
+      "Electricity Bill": 1,
+      "Water Bill": 1,
+      "Phone/Mobile Bill": 1,
+      "Internet Bill": 1,
+      "Credit Card Bill": 1,
+      "Gas Bill": 1
+    },
+    "latest_classifications": [
+      {
+        "timestamp": "2026-04-11T09:43:59.946181",
+        "original_type": "Bill",
+        "specific_type": "Water Bill",
+        "confidence": 1.0,
+        "type_scores": {
+          "Electricity Bill": 0,
+          "Water Bill": 4,
+          "Gas Bill": 0,
+          "Phone/Mobile Bill": 0,
+          "Internet Bill": 0,
+          "Credit Card Bill": 0,
+          "Insurance Bill": 0,
+          "Rent/Lease Bill": 0,
+          "Subscription Bill": 0
+        },
+        "matched_patterns": [
+          "water",
+          "water supply",
+          "bwssb",
+          "water charges"
+        ]
+      },
+      {
+        "timestamp": "2026-04-11T09:43:59.946678",
+        "original_type": "Bill",
+        "specific_type": "Phone/Mobile Bill",
+        "confidence": 1.0,
+        "type_scores": {
+          "Electricity Bill": 0,
+          "Water Bill": 0,
+          "Gas Bill": 0,
+          "Phone/Mobile Bill": 3,
+          "Internet Bill": 0,
+          "Credit Card Bill": 0,
+          "Insurance Bill": 0,
+          "Rent/Lease Bill": 0,
+          "Subscription Bill": 0
+        },
+        "matched_patterns": [
+          "mobile",
+          "postpaid",
+          "airtel"
+        ]
+      },
+      {
+        "timestamp": "2026-04-11T09:43:59.947254",
+        "original_type": "Bill",
+        "specific_type": "Internet Bill",
+        "confidence": 1.0,
+        "type_scores": {
+          "Electricity Bill": 0,
+          "Water Bill": 0,
+          "Gas Bill": 0,
+          "Phone/Mobile Bill": 2,
+          "Internet Bill": 3,
+          "Credit Card Bill": 0,
+          "Insurance Bill": 0,
+          "Rent/Lease Bill": 1,
+          "Subscription Bill": 0
+        },
+        "matched_patterns": [
+          "broadband",
+          "fiber",
+          "jiofiber"
+        ]
+      },
+      {
+        "timestamp": "2026-04-11T09:43:59.947839",
+        "original_type": "Bill",
+        "specific_type": "Credit Card Bill",
+        "confidence": 1.0,
+        "type_scores": {
+          "Electricity Bill": 0,
+          "Water Bill": 0,
+          "Gas Bill": 0,
+          "Phone/Mobile Bill": 0,
+          "Internet Bill": 0,
+          "Credit Card Bill": 5,
+          "Insurance Bill": 0,
+          "Rent/Lease Bill": 0,
+          "Subscription Bill": 0
+        },
+        "matched_patterns": [
+          "credit card",
+          "card statement",
+          "total outstanding",
+          "credit limit",
+          "available credit"
+        ]
+      },
+      {
+        "timestamp": "2026-04-11T09:43:59.948394",
+        "original_type": "Bill",
+        "specific_type": "Gas Bill",
+        "confidence": 1.0,
+        "type_scores": {
+          "Electricity Bill": 0,
+          "Water Bill": 0,
+          "Gas Bill": 3,
+          "Phone/Mobile Bill": 0,
+          "Internet Bill": 0,
+          "Credit Card Bill": 0,
+          "Insurance Bill": 0,
+          "Rent/Lease Bill": 0,
+          "Subscription Bill": 0
+        },
+        "matched_patterns": [
+          "gas",
+          "lpg",
+          "bharat gas"
+        ]
+      }
+    ],
+    "accuracy_metrics": {
+      "high_confidence_count": 6,
+      "medium_confidence_count": 0,
+      "low_confidence_count": 0
+    }
+  },
+  "validator_report": {
+    "total_validations": 6,
+    "success_rate": 0.0,
+    "document_type_distribution": {
+      "Electricity Bill": 1,
+      "Water Bill": 1,
+      "Phone/Mobile Bill": 1,
+      "Internet Bill": 1,
+      "Credit Card Bill": 1,
+      "Gas Bill": 1
+    },
+    "confidence_distribution": {
+      "high": 0,
+      "medium": 0,
+      "low": 6
+    },
+    "latest_validations": [
+      {
+        "validation_timestamp": "2026-04-11T09:43:59.946266",
+        "document_type": "Water Bill",
+        "field_validations": {},
+        "overall_confidence": 0.0,
+        "anti_hallucination_checks": {
+          "empty_fields": [],
+          "suspicious_patterns": [],
+          "data_consistency": {},
+          "confidence_warnings": [
+            "Low extraction confidence: 0"
+          ]
+        },
+        "errors": [
+          "No text extracted from document"
+        ],
+        "warnings": []
+      },
+      {
+        "validation_timestamp": "2026-04-11T09:43:59.946774",
+        "document_type": "Phone/Mobile Bill",
+        "field_validations": {},
+        "overall_confidence": 0.0,
+        "anti_hallucination_checks": {
+          "empty_fields": [],
+          "suspicious_patterns": [],
+          "data_consistency": {},
+          "confidence_warnings": [
+            "Low extraction confidence: 0"
+          ]
+        },
+        "errors": [
+          "No text extracted from document"
+        ],
+        "warnings": []
+      },
+      {
+        "validation_timestamp": "2026-04-11T09:43:59.947345",
+        "document_type": "Internet Bill",
+        "field_validations": {},
+        "overall_confidence": 0.0,
+        "anti_hallucination_checks": {
+          "empty_fields": [],
+          "suspicious_patterns": [],
+          "data_consistency": {},
+          "confidence_warnings": [
+            "Low extraction confidence: 0"
+          ]
+        },
+        "errors": [
+          "No text extracted from document"
+        ],
+        "warnings": []
+      },
+      {
+        "validation_timestamp": "2026-04-11T09:43:59.947926",
+        "document_type": "Credit Card Bill",
+        "field_validations": {},
+        "overall_confidence": 0.0,
+        "anti_hallucination_checks": {
+          "empty_fields": [],
+          "suspicious_patterns": [],
+          "data_consistency": {},
+          "confidence_warnings": [
+            "Low extraction confidence: 0"
+          ]
+        },
+        "errors": [
+          "No text extracted from document"
+        ],
+        "warnings": []
+      },
+      {
+        "validation_timestamp": "2026-04-11T09:43:59.948505",
+        "document_type": "Gas Bill",
+        "field_validations": {},
+        "overall_confidence": 0.0,
+        "anti_hallucination_checks": {
+          "empty_fields": [],
+          "suspicious_patterns": [],
+          "data_consistency": {},
+          "confidence_warnings": [
+            "Low extraction confidence: 0"
+          ]
+        },
+        "errors": [
+          "No text extracted from document"
+        ],
+        "warnings": []
+      }
+    ],
+    "anti_hallucination_summary": {
+      "total_empty_fields_detected": 0,
+      "total_suspicious_patterns_detected": 0,
+      "total_confidence_warnings": 6,
+      "hallucination_risk_score": 1.0
+    }
+  },
+  "detailed_results": [
+    {
+      "expected_type": "Electricity Bill",
+      "classified_type": "Electricity Bill",
+      "confidence": 1.0,
+      "is_correct": true,
+      "explanation": "Document classified as 'Electricity Bill' with 100.00% confidence.\nScore breakdown:\n  - Bill: 16.0\n  - Invoice: 0\n  - Receipt: 0\n  - PAN Card: 0\n  - GST Document: 0\n",
+      "extraction_data": {},
+      "validation_errors": [
+        "No text extracted from document"
+      ],
+      "validation_details": {
+        "validation_timestamp": "2026-04-11T09:43:59.945534",
+        "document_type": "Electricity Bill",
+        "field_validations": {},
+        "overall_confidence": 0.0,
+        "anti_hallucination_checks": {
+          "empty_fields": [],
+          "suspicious_patterns": [],
+          "data_consistency": {},
+          "confidence_warnings": [
+            "Low extraction confidence: 0"
+          ]
+        },
+        "errors": [
+          "No text extracted from document"
+        ],
+        "warnings": []
+      },
+      "classification_details": {
+        "matched_keywords": [],
+        "all_scores": {
+          "Invoice": 0,
+          "Bill": 16.0,
+          "Receipt": 0,
+          "PAN Card": 0,
+          "GST Document": 0
+        },
+        "confidence": 1.0
+      },
+      "timestamp": "2026-04-11T09:43:59.945647"
+    },
+    {
+      "expected_type": "Water Bill",
+      "classified_type": "Water Bill",
+      "confidence": 1.0,
+      "is_correct": true,
+      "explanation": "Document classified as 'Water Bill' with 100.00% confidence.\nScore breakdown:\n  - Bill: 4.0\n  - Invoice: 0\n  - Receipt: 0\n  - PAN Card: 0\n  - GST Document: 0\n",
+      "extraction_data": {},
+      "validation_errors": [
+        "No text extracted from document"
+      ],
+      "validation_details": {
+        "validation_timestamp": "2026-04-11T09:43:59.946266",
+        "document_type": "Water Bill",
+        "field_validations": {},
+        "overall_confidence": 0.0,
+        "anti_hallucination_checks": {
+          "empty_fields": [],
+          "suspicious_patterns": [],
+          "data_consistency": {},
+          "confidence_warnings": [
+            "Low extraction confidence: 0"
+          ]
+        },
+        "errors": [
+          "No text extracted from document"
+        ],
+        "warnings": []
+      },
+      "classification_details": {
+        "matched_keywords": [],
+        "all_scores": {
+          "Invoice": 0,
+          "Bill": 4.0,
+          "Receipt": 0,
+          "PAN Card": 0,
+          "GST Document": 0
+        },
+        "confidence": 1.0
+      },
+      "timestamp": "2026-04-11T09:43:59.946338"
+    },
+    {
+      "expected_type": "Phone Bill",
+      "classified_type": "Phone/Mobile Bill",
+      "confidence": 1.0,
+      "is_correct": false,
+      "explanation": "Document classified as 'Phone/Mobile Bill' with 100.00% confidence.\nScore breakdown:\n  - Bill: 8.0\n  - Invoice: 0\n  - Receipt: 0\n  - PAN Card: 0\n  - GST Document: 0\n",
+      "extraction_data": {},
+      "validation_errors": [
+        "No text extracted from document"
+      ],
+      "validation_details": {
+        "validation_timestamp": "2026-04-11T09:43:59.946774",
+        "document_type": "Phone/Mobile Bill",
+        "field_validations": {},
+        "overall_confidence": 0.0,
+        "anti_hallucination_checks": {
+          "empty_fields": [],
+          "suspicious_patterns": [],
+          "data_consistency": {},
+          "confidence_warnings": [
+            "Low extraction confidence: 0"
+          ]
+        },
+        "errors": [
+          "No text extracted from document"
+        ],
+        "warnings": []
+      },
+      "classification_details": {
+        "matched_keywords": [],
+        "all_scores": {
+          "Invoice": 0,
+          "Bill": 8.0,
+          "Receipt": 0,
+          "PAN Card": 0,
+          "GST Document": 0
+        },
+        "confidence": 1.0
+      },
+      "timestamp": "2026-04-11T09:43:59.946873"
+    },
+    {
+      "expected_type": "Internet Bill",
+      "classified_type": "Internet Bill",
+      "confidence": 1.0,
+      "is_correct": true,
+      "explanation": "Document classified as 'Internet Bill' with 100.00% confidence.\nScore breakdown:\n  - Bill: 3.0\n  - Invoice: 0\n  - Receipt: 0\n  - PAN Card: 0\n  - GST Document: 0\n",
+      "extraction_data": {},
+      "validation_errors": [
+        "No text extracted from document"
+      ],
+      "validation_details": {
+        "validation_timestamp": "2026-04-11T09:43:59.947345",
+        "document_type": "Internet Bill",
+        "field_validations": {},
+        "overall_confidence": 0.0,
+        "anti_hallucination_checks": {
+          "empty_fields": [],
+          "suspicious_patterns": [],
+          "data_consistency": {},
+          "confidence_warnings": [
+            "Low extraction confidence: 0"
+          ]
+        },
+        "errors": [
+          "No text extracted from document"
+        ],
+        "warnings": []
+      },
+      "classification_details": {
+        "matched_keywords": [],
+        "all_scores": {
+          "Invoice": 0,
+          "Bill": 3.0,
+          "Receipt": 0,
+          "PAN Card": 0,
+          "GST Document": 0
+        },
+        "confidence": 1.0
+      },
+      "timestamp": "2026-04-11T09:43:59.947438"
+    },
+    {
+      "expected_type": "Credit Card Bill",
+      "classified_type": "Credit Card Bill",
+      "confidence": 1.0,
+      "is_correct": true,
+      "explanation": "Document classified as 'Credit Card Bill' with 100.00% confidence.\nScore breakdown:\n  - Bill: 2.0\n  - Invoice: 0\n  - Receipt: 0\n  - PAN Card: 0\n  - GST Document: 0\n",
+      "extraction_data": {},
+      "validation_errors": [
+        "No text extracted from document"
+      ],
+      "validation_details": {
+        "validation_timestamp": "2026-04-11T09:43:59.947926",
+        "document_type": "Credit Card Bill",
+        "field_validations": {},
+        "overall_confidence": 0.0,
+        "anti_hallucination_checks": {
+          "empty_fields": [],
+          "suspicious_patterns": [],
+          "data_consistency": {},
+          "confidence_warnings": [
+            "Low extraction confidence: 0"
+          ]
+        },
+        "errors": [
+          "No text extracted from document"
+        ],
+        "warnings": []
+      },
+      "classification_details": {
+        "matched_keywords": [],
+        "all_scores": {
+          "Invoice": 0,
+          "Bill": 2.0,
+          "Receipt": 0,
+          "PAN Card": 0,
+          "GST Document": 0
+        },
+        "confidence": 1.0
+      },
+      "timestamp": "2026-04-11T09:43:59.948005"
+    },
+    {
+      "expected_type": "Gas Bill",
+      "classified_type": "Gas Bill",
+      "confidence": 1.0,
+      "is_correct": true,
+      "explanation": "Document classified as 'Gas Bill' with 100.00% confidence.\nScore breakdown:\n  - Bill: 3.0\n  - Invoice: 0\n  - Receipt: 0\n  - PAN Card: 0\n  - GST Document: 0\n",
+      "extraction_data": {},
+      "validation_errors": [
+        "No text extracted from document"
+      ],
+      "validation_details": {
+        "validation_timestamp": "2026-04-11T09:43:59.948505",
+        "document_type": "Gas Bill",
+        "field_validations": {},
+        "overall_confidence": 0.0,
+        "anti_hallucination_checks": {
+          "empty_fields": [],
+          "suspicious_patterns": [],
+          "data_consistency": {},
+          "confidence_warnings": [
+            "Low extraction confidence: 0"
+          ]
+        },
+        "errors": [
+          "No text extracted from document"
+        ],
+        "warnings": []
+      },
+      "classification_details": {
+        "matched_keywords": [],
+        "all_scores": {
+          "Invoice": 0,
+          "Bill": 3.0,
+          "Receipt": 0,
+          "PAN Card": 0,
+          "GST Document": 0
+        },
+        "confidence": 1.0
+      },
+      "timestamp": "2026-04-11T09:43:59.948585"
+    }
+  ],
+  "test_timestamp": "2026-04-11T09:43:59.950003"
+}

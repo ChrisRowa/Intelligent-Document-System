@@ -1,0 +1,15 @@
+{
+    "ocr_mode": "Hybrid (Tesseract + EasyOCR)",
+    "confidence_threshold": 65,
+    "auto_correction": true,
+    "export_location": "E:\\IPCV-main\\output",
+    "secure_encryption": true,
+    "auto_cleanup": true,
+    "parallel_workers": 8,
+    "gpu_acceleration": false,
+    "high_speed_mode": true,
+    "classification_logic": "Hybrid Engine",
+    "retention_period": 30,
+    "cloud_sync": false,
+    "output_format": "CSV + Excel"
+}
